@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HostHop SSH Privacy Policy</title>
+<style>
+  body { background:#0B1C2C; color:#E8F4F8; font-family: Georgia, 'Times New Roman', serif;
+         margin:0; padding:2.2em 1.2em 3em; }
+  main { max-width: 44em; margin: 0 auto; }
+  h1 { color:#4DD8E6; font-family: Helvetica, Arial, sans-serif; font-size:1.7em; margin-bottom:.2em; }
+  h2 { color:#4DD8E6; font-family: Helvetica, Arial, sans-serif; font-size:1.15em; margin-top:1.8em; }
+  p, li { line-height:1.55; font-size:1.02em; }
+  .updated { color:#A8C4CE; font-style: italic; }
+  strong { color:#fff; }
+</style>
+</head>
+<body>
+<main>
+<h1>HostHop SSH Privacy Policy</h1>
+<p class="updated">Last updated: December 30, 2026</p>
+
+<p>HostHop SSH ("the app") is an SSH client and terminal published by Ron Gardner.
+This policy describes exactly what the app does with your information.
+The short version: <strong>the app runs no server of ours, has no accounts, no ads,
+and no analytics. It connects only to SSH servers you configure yourself.
+We don't use your data for anything — we never receive any of it.</strong></p>
+
+<h2>What the app stores on your device</h2>
+<p>Everything the app remembers lives in its private storage on your phone, and nowhere else:</p>
+<ul>
+  <li><strong>Your saved hosts</strong> — the labels, server addresses, ports, and usernames you enter, plus your per-host choices (sign-in method, terminal font, tunnels, and jump-host settings).</li>
+  <li><strong>Your SSH keys</strong> — private keys you generate in the app or import into it are stored encrypted (AES-256-GCM), with the wrapping key held in the Android Keystore, the phone's protected key storage.</li>
+  <li><strong>Server fingerprints</strong> — the host keys of servers you've trusted, so the app can verify them on later connections and block a connection if a server's key changes.</li>
+  <li><strong>Your snippets and settings</strong> — saved commands and your preferences (font, text size, keep-alive, tier status).</li>
+</ul>
+<p>Uninstalling the app, or clearing its storage in Android Settings, erases all of it.</p>
+
+<h2>What is never stored</h2>
+<ul>
+  <li><strong>Passwords are never stored.</strong> When you sign in with a password, you type it at connect time; it is held in memory only for that sign-in and is gone when the connection ends.</li>
+  <li><strong>Two-factor answers are never stored.</strong> Responses to keyboard-interactive prompts (such as one-time codes) are used for that sign-in only, kept in memory, and wiped after use.</li>
+  <li><strong>Biometric data never reaches the app.</strong> If you turn on the optional biometric gate for stored keys, Android's own biometric system checks you and tells the app only "yes" or "no." The app never sees or stores your fingerprint or face data.</li>
+</ul>
+
+<h2>Where your network traffic goes</h2>
+<p>The app's only network connections are the SSH connections <strong>you</strong> start, to the servers <strong>you</strong> configured — directly, through any jump hosts you chose, and through any tunnels you defined. Everything in those connections — your terminal sessions, your files moved with SFTP, your tunnel traffic — travels between your phone and your own servers, encrypted by the SSH protocol. None of it passes through, or is visible to, any server of ours. There is no server of ours.</p>
+<p>If you use the built-in file browser, files move only between your phone and the server you're connected to, and downloads land only where you choose to save them with the system file picker.</p>
+
+<h2>Encrypted backups</h2>
+<p>The app can export one backup file containing your hosts, keys, fingerprints, snippets, and settings. The backup is created only when you ask for it, is encrypted with a password you choose (AES-256-GCM, with the key derived from your password), and is saved only where you put it using the system file picker. We never receive the file or your backup password, and there is no way for us to recover either one.</p>
+
+<h2>Purchases (Google Play)</h2>
+<p>The optional Plus and Unlimited upgrades are one-time purchases processed by Google Play. Google handles the payment under Google's own privacy policy (https://policies.google.com/privacy); we never see or store your payment details. The app records, on your device, only which tier you own.</p>
+
+<h2>Permissions the app asks for, and why</h2>
+<ul>
+  <li><strong>Internet and network state</strong> — to make the SSH connections you start.</li>
+  <li><strong>Foreground service</strong> — to keep your open SSH sessions alive while the app is in the background or the screen is off. It runs only while at least one session is connected, and its notification shows how many.</li>
+  <li><strong>Notifications</strong> — to show that session status notification.</li>
+  <li><strong>Biometric / fingerprint</strong> — only for the optional key-unlock gate described above, and only if you turn it on.</li>
+  <li><strong>Google Play Billing</strong> — to process the optional one-time upgrades.</li>
+</ul>
+<p>The app asks for nothing else: no location, no contacts, no camera or microphone, and no access to your photos or files outside the system pickers you open yourself.</p>
+
+<h2>What we do not do</h2>
+<ul>
+  <li>No analytics or tracking of any kind</li>
+  <li>No advertising, and no advertising SDKs</li>
+  <li>No sale or sharing of personal data — we never receive any</li>
+  <li>No accounts, no sign-in, no cloud sync</li>
+</ul>
+
+<h2>Children</h2>
+<p>HostHop SSH is a technical tool for people who administer servers. It is not directed at children under 13.</p>
+
+<h2>Changes to this policy</h2>
+<p>If a future version of the app changes anything described here, this page will be updated and the "Last updated" date changed before or when that version ships.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: rgardneryt@gmail.com</p>
+</main>
+</body>
+</html>
